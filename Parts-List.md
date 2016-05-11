@@ -11,6 +11,6 @@ My preferred ones are debuggers by segger, since they offer wide application sup
 * USB-Serial adapter
 
 **Mechanical Setup:**
-*Frame
-*Propellers
+* Frame
+* Propellers
 *
