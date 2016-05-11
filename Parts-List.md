@@ -10,7 +10,7 @@ My preferred ones are debuggers by segger, since they offer wide application sup
 * RC Receiver (SAT)
 * USB-Serial adapter
 * Battery - LIPO 100mAh 3S 
-* 2 x LED Set from nanoheli.net
+* 2 x LED Set from Nanoheli.net
 
 **Mechanical Setup:**
 * Frame 220size from Nanoheli.net
