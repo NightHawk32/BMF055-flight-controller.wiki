@@ -13,4 +13,3 @@ My preferred ones are debuggers by segger, since they offer wide application sup
 **Mechanical Setup:**
 * Frame
 * Propellers
-*
