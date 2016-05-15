@@ -14,6 +14,6 @@ My preferred ones are debuggers by segger, since they offer wide application sup
 * **LED:** To make the quad more visible in flight LEDs can be added in the front and in the back. Normal 12V flexible LED stripes can be used and can be directly connected to the flight battery.
 
 **Mechanical Setup:**
-* **Frame:** 
-* **Propellers:** 45x40 3D
-* **Canopy:** 
+* **Frame:** In this build a DynamX220 frame was used, so a frame with approximately 220m motor axis distance is suitable, as long as 1306 motors are mountable.
+* **Propellers:** For normal flying and light acro 5040 half-symmetrical propellers will be more efficient and they will also provide more thrust. Especially for 2S operation this is an option. For 3D flying symmetrical propellers similar to 4540 should be used. Lighter propellers will increase direction reversing speed.
+* **Canopy:** The canopy is specificially designed for this build. It improves aerodynamics slightly for high speed flying but it was mainly added for optical reasons. 
