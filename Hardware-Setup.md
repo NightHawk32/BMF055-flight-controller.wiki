@@ -1,6 +1,8 @@
 ### Shuttle Board Pin-Out
 <p align="center"><img src=https://github.com/NightHawk32/BMF055-flight-controller/blob/master/images/shuttle_pins.JPG height=600 /></p>
 
+VDD and VDDIO should be connected to a stable and low-noise 3.3V voltage regulator. Less noise on the supply voltage allows less jitter in the signal generation an clocking of the SAMD20 and therefore a more stable flight behaviour. Using a linear regulator connected directly to the flight battery can cause quite some heat, so bringin the voltage down in multiple steps would be an option. For example a switching regulator from battery to 5V could be used.
+
 ### Pins For Copter Application
 
 | BMF055 PIN    | Usage         |
@@ -51,3 +53,6 @@ These pins are blocked and can be re-used for other purposes under some curcumst
 | PB03          | interrupt 2     |
 | PA30          | SWCLK SWD prog  |
 | PA31          | SWDIO SWD prog  |
+
+### Prtototype Setup
+<p align="center"><img src=https://github.com/NightHawk32/BMF055-flight-controller/blob/master/images/DSC06806_s.jpg height=500 /></p>
