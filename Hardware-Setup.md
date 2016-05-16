@@ -5,10 +5,10 @@
 
 | BMF055 PIN    | Usage         |
 | ------------- |-------------  |
-| PA22          | Motor 0       |
-| PA23          | Motor 1       |
-| PB00          | Motor 2       |
-| PB01          | Motor 3       |
+| PA22          | motor 0       |
+| PA23          | motor 1       |
+| PB00          | motor 2       |
+| PB01          | motor 3       |
 | PA21          | Spektrum receiver TX |
 | PA28          | bootpin       |
 | PA24          | LED           |
@@ -18,7 +18,19 @@
 If a Bootloader is installed bootpin has to be pulled low at startup to enter the bootloader.  
 
 
-Uart is used for bootloader and setting control loop parameters or radio configuration via Multiwii GUI. These settings are stored in the micro controller's flash via EEPROM emulation.
+Uart is used for bootloader and setting control loop parameters or radio configuration via Multiwii GUI. These settings are stored in the micro controller's flash via EEPROM emulation. To reserve an area in the SAMD20's flash for EEPROM emulation the NVMCTRL_EEPROM_SIZE fuse hat to be set to 0x04.
+
+### Pin Multiplexing
+The SAMD20 allows only limited pin periphrial multiplexing for so the amount of possible configurations for this application is very limited. Here is an overwiew which components are already in use.
+
+| Module          | Usage         |
+| --------------- |-------------  |
+| timer/counter 6 | system, milliseconds, microseconds |
+| timer/counter 4 | motor 0,1       |
+| timer/counter 7 | motor 2,3        |
+| Sercom 5        | USART for bootloader and configuration      |
+| Sercom 3        | USART for Spektrum receiver |
+| Sercom 1        | internal sensor communication via SPI |
 
 
 ### Motor Layout
