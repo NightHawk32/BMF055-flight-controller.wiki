@@ -54,7 +54,7 @@ These pins are blocked and can be re-used for other purposes under some curcumst
 | PA30          | SWCLK SWD prog  |
 | PA31          | SWDIO SWD prog  |
 
-### Prtototype Setup
+### Prototype Setup
 <p align="center"><img src=https://github.com/NightHawk32/BMF055-flight-controller/blob/master/images/DSC06806_s.jpg height=500 /></p>
 
 <p align="center"><img src=https://github.com/NightHawk32/BMF055-flight-controller/blob/master/images/schematic.JPG height=700 /></p>
