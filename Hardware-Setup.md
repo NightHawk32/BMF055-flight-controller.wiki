@@ -56,3 +56,5 @@ These pins are blocked and can be re-used for other purposes under some curcumst
 
 ### Prtototype Setup
 <p align="center"><img src=https://github.com/NightHawk32/BMF055-flight-controller/blob/master/images/DSC06806_s.jpg height=500 /></p>
+
+<p align="center"><img src=https://github.com/NightHawk32/BMF055-flight-controller/blob/master/images/schematic.JPG height=700 /></p>
